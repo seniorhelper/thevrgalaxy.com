@@ -91,6 +91,7 @@ export class App {
   async enterWorld(id, via) {
     if (this.loadingWorld) return; const cfg = byId(id); if (!cfg) return;
     if (!via && !S.unlocked(id) && !S.found.includes(id)) { this.ui.toast('That world is still locked.'); return; }
+    if (window.VRPass && !VRPass.ok(id)) { VRPass.ask(null, this.renderer.xr.getSession()); return; }
     if (!S.seenIntro && !via) { S.seenIntro = true; S.save(); this.ui.intro(() => this.enterWorld(id, via)); return; }
     this.loadingWorld = true; this.ui.hideCard(); Sound.init();
     const go = async () => {

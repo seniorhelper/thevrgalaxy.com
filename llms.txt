@@ -4,7 +4,7 @@
 
 ## Key facts
 
-- Price: free, runs in the browser, nothing to install.
+- Price: every world free through December 31, 2026. After that Lumora and Gloopa stay free; the rest open with the VR All-Access Pass. Nothing to install.
 - Platforms: desktop and laptop browsers, phones and tablets, and VR headsets through WebXR (tap Enter VR).
 - Worlds: 15 total. 2 open at the start, 10 unlock with Harmony Shards, 3 hidden and found only through play and clues.
 - Story: The Harmony Run. The Static jammed the galaxy's song; the player frees worlds and learns there was never anything to fight for.
